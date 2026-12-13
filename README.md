@@ -60,13 +60,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 🧩 💡 🧰 🥡 🦀 Hyperscale Ecosystem Hub
+## 🌿 Hyperscale Ecosystem Hub
 
-**About:** Hyperscale Ecosystem Hub is an ECO-SYS project concept for Ecosystem platform services, documented in a dedicated repository.
+**About 🧭:** Hyperscale Ecosystem Hub is an ECO-SYS project concept for 🧩 Ecosystem platform services, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-hyperscale-ecosystem-hub/](https://simoouahbighalinoa.github.io/eco-hyperscale-ecosystem-hub/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-hyperscale-ecosystem-hub/](https://simoouahbighalinoa.github.io/eco-hyperscale-ecosystem-hub/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥡
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦀 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
